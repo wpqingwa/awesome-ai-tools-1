@@ -68,6 +68,7 @@ Found a broken link or an amazing new tool we missed? We'd love your help! Pleas
 | [🤖 AI-Related Tools](#-ai-related-tools)                                         | Miscellaneous tools leveraging AI technology.                                 |
 | [OpenAI](#openai)                                                                 | Models, tools, and subscriptions from OpenAI.                                 |
 | [🆕 Additional AI and Productivity Tools](#-additional-ai-and-productivity-tools) | New AI tools and services for productivity and innovation.                    |
+- [ToolArks](https://toolarks.com) - Smart, Secure & Private Online Tools. All processing happens 100% locally in your browser.
 | [💾 GPU Rental Services](#-gpu-rental-services-for-large-language-models)         | Services for renting GPUs to train and deploy AI models.                      |
 | [🌐 Chrome Extensions](#-list-of-google-chrome-extensions)                        | Useful AI-powered Chrome extensions.                                          |
 | [🖋️ Learning AI/ML](#learning-ai-and-ml)                                          | Resources for learning AI and machine learning.                               |
@@ -533,6 +534,7 @@ This section covers the latest AI-driven robots, ranging from quadruped robotic 
 ---
 
 ## 🆕 Additional AI and Productivity Tools
+- [ToolArks](https://toolarks.com) - Smart, Secure & Private Online Tools. All processing happens 100% locally in your browser.
 
 [🔝 Back to Top](#top)
 
